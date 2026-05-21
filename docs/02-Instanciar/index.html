@@ -1,0 +1,1248 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../03-Encapsulacio/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Atributs de classe i d'instància - OPP</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/estils.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#atributs-de-classe-i-dinstancia" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="OPP" class="md-header__button md-logo" aria-label="OPP" data-md-component="logo">
+      
+  <img src="../assets/Python.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            OPP
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Atributs de classe i d'instància
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Canvia a mode oscur"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Canvia a mode oscur" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Canvia a mode clar"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Canvia a mode clar" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="OPP" class="md-nav__button md-logo" aria-label="OPP" data-md-component="logo">
+      
+  <img src="../assets/Python.png" alt="logo">
+
+    </a>
+    OPP
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programació orientada a objectes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atributs de classe i d'instància
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atributs de classe i d'instància
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#atributs-dinstancia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atributs d'instància
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#metodes-dinstancia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mètodes d'instància
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crear-i-modificar-atributs-amb-metodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear i modificar atributs amb mètodes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#constructor-__init__" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constructor __init__()
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relacio-entre-parametres-i-atributs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relació entre paràmetres i atributs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#constructors-amb-valors-per-defecte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constructors amb valors per defecte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#validacio-datributs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Validació d'atributs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#atributs-de-classe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atributs de classe
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#shadowing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shadowing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errors-comuns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errors comuns
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-Encapsulacio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Encapsulació
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-getter_setter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Control d’accés als atributs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-metodes_especials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mètodes especials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-composicio_objectes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composició
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-herencia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herència simple
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-herencia_multiple/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herència múltiple
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-metodes_estatics_classe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mètodes estàtics i de classe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-dataclasses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dataclasses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-solid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principis SOLID
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#atributs-dinstancia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atributs d'instància
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#metodes-dinstancia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mètodes d'instància
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crear-i-modificar-atributs-amb-metodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear i modificar atributs amb mètodes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#constructor-__init__" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constructor __init__()
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relacio-entre-parametres-i-atributs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relació entre paràmetres i atributs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#constructors-amb-valors-per-defecte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constructors amb valors per defecte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#validacio-datributs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Validació d'atributs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#atributs-de-classe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atributs de classe
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#shadowing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shadowing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errors-comuns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errors comuns
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="atributs-de-classe-i-dinstancia">Atributs de classe i d’instància</h1>
+<p>Una <strong>classe</strong> es definix amb la paraula reservada <strong>class</strong>, seguida del <strong>nom de la classe</strong>. Per convenció, els noms s’escriuen en <em>PascalCase</em>.</p>
+<p>A continuació, definim la classe <em><code>Alumne</code></em>, sense atributs ni mètodes, i creem dos objectes, <em><code>a1</code></em> i <em><code>a2</code></em>, a partir d'ella.</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">pass</span>
+
+<span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">()</span>
+<span class="n">a2</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">()</span>
+</code></pre></div>
+<p>La sentència:</p>
+<div class="highlight"><pre><span></span><code><span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">()</span>
+</code></pre></div>
+<p>crea un objecte de tipus <em><code>Alumne</code></em> i guarda la referència a eixe objecte dins de la variable <em><code>a1</code></em>. De manera anàloga, <em><code>a2</code></em> fa referència a un altre objecte diferent i independent.</p>
+<h2 id="atributs-dinstancia">Atributs d'instància</h2>
+<div class="admonition note">
+<p class="admonition-title">Atributs d'instància</p>
+<p>Els <strong>atributs d’instància</strong> són variables que pertanyen a un <strong>objecte</strong> concret. Cada objecte manté els seus propis atributs i, per tant, el seu propi estat.</p>
+</div>
+<p>En el següent exemple, creem els atributs <em><code>nom</code></em> i <em><code>edat</code></em> directament sobre l’objecte <em><code>a1</code></em>.</p>
+<div class="highlight"><pre><span></span><code><span class="n">a1</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="s2">&quot;Carles&quot;</span>
+<span class="n">a1</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="mi">18</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">a1</span><span class="o">.</span><span class="n">nom</span><span class="p">)</span>           <span class="c1"># Carles</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a1</span><span class="o">.</span><span class="n">edat</span><span class="p">)</span>          <span class="c1"># 18</span>
+</code></pre></div>
+<p>Tot i que Python permet crear atributs «sobre la marxa», esta no és la forma habitual de treballar. Normalment, els atributs es definixen i es modifiquen des de mètodes de la pròpia classe, de manera més controlada i organitzada.</p>
+<h2 id="metodes-dinstancia">Mètodes d'instància</h2>
+<div class="admonition note">
+<p class="admonition-title">Mètode d'instància</p>
+<p>Els <strong>mètodes d’instància</strong> són funcions definides dins d’una classe que treballen sobre un objecte concret. Estos <em>mètodes</em> poden accedir als <em>atributs</em> de l’<em>objecte</em> i modificar el seu <em>estat intern</em>, és a dir, els valors dels seus <em>atributs</em>. </p>
+</div>
+<p>Quan definim un <strong>mètode d’instància</strong>, el primer paràmetre ha de ser sempre <strong><code>self</code></strong>.</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">saludar</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hola&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>Els paràmetre <strong><code>self</code></strong> és una referència a l’objecte que executa el mètode.</p>
+<p>Per exemple, si fem:
+<div class="highlight"><pre><span></span><code><span class="n">a1</span><span class="o">.</span><span class="n">saludar</span><span class="p">()</span>
+</code></pre></div></p>
+<p>internament Python executa una cosa equivalent a:</p>
+<div class="highlight"><pre><span></span><code><span class="n">Alumne</span><span class="o">.</span><span class="n">saludar</span><span class="p">(</span><span class="n">a1</span><span class="p">)</span>
+</code></pre></div>
+<p>En este cas:</p>
+<ul>
+<li>
+<p><strong><code>a1</code></strong> és l’objecte que executa el mètode <em><code>saludar</code></em>.</p>
+</li>
+<li>
+<p>Python passa automàticament <strong><code>a1</code></strong> com a primer argument.</p>
+</li>
+<li>
+<p>Dins del mètode, <code>self</code> fa referència a <strong><code>a1</code></strong>.</p>
+</li>
+</ul>
+<h2 id="crear-i-modificar-atributs-amb-metodes">Crear i modificar atributs amb mètodes</h2>
+<p>El més habitual és crear i modificar els atributs des de mètodes de la classe.</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">assignar_dades</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="n">edat</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">presentar</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Em dic </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2"> i tinc </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">edat</span><span class="si">}</span><span class="s2"> anys.&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>En este exemple:
+* <em><code>assignar_dades()</code></em> crea o modifica els atributs <em><code>nom</code></em> i <em><code>edat</code></em>.
+* <em><code>presentar()</code></em> accedix a eixos atributs per a mostrar informació de l’objecte.</p>
+<p>Ara podem crear objectes i treballar amb ells:</p>
+<div class="highlight"><pre><span></span><code><span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">()</span>
+<span class="n">a1</span><span class="o">.</span><span class="n">assignar_dades</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>
+<span class="n">a1</span><span class="o">.</span><span class="n">presentar</span><span class="p">()</span>          <span class="c1"># Em dic Carles i tinc 18 anys.</span>
+
+<span class="n">a2</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">()</span>
+<span class="n">a2</span><span class="o">.</span><span class="n">assignar_dades</span><span class="p">(</span><span class="s2">&quot;Maria&quot;</span><span class="p">,</span> <span class="mi">19</span><span class="p">)</span>
+<span class="n">a2</span><span class="o">.</span><span class="n">presentar</span><span class="p">()</span>          <span class="c1"># Em dic Maria i tinc 19 anys.</span>
+</code></pre></div>
+<p>D’esta manera,  quan fem:
+<div class="highlight"><pre><span></span><code><span class="n">a1</span><span class="o">.</span><span class="n">assignar_dades</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>
+</code></pre></div></p>
+<p>Python interpreta internament:</p>
+<div class="highlight"><pre><span></span><code><span class="n">Alumne</span><span class="o">.</span><span class="n">assignar_dades</span><span class="p">(</span><span class="n">a1</span><span class="p">,</span> <span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>
+</code></pre></div>
+<p>i assigna:</p>
+<div class="highlight"><pre><span></span><code><span class="bp">self</span> <span class="o">=</span> <span class="n">a1</span>
+<span class="n">nom</span> <span class="o">=</span> <span class="s2">&quot;Carles&quot;</span>
+<span class="n">edat</span> <span class="o">=</span> <span class="mi">18</span>
+</code></pre></div>
+<p>De manera anàloga:
+<div class="highlight"><pre><span></span><code><span class="n">a2</span><span class="o">.</span><span class="n">assignar_dades</span><span class="p">(</span><span class="s2">&quot;Maria&quot;</span><span class="p">,</span> <span class="mi">19</span><span class="p">)</span>
+</code></pre></div></p>
+<p>equival a:</p>
+<div class="highlight"><pre><span></span><code><span class="n">Alumne</span><span class="o">.</span><span class="n">assignar_dades</span><span class="p">(</span><span class="n">a2</span><span class="p">,</span> <span class="s2">&quot;Maria&quot;</span><span class="p">,</span> <span class="mi">19</span><span class="p">)</span>
+</code></pre></div>
+<p>i, per tant:</p>
+<div class="highlight"><pre><span></span><code><span class="bp">self</span> <span class="o">=</span> <span class="n">a2</span>
+<span class="n">nom</span> <span class="o">=</span> <span class="s2">&quot;Maria&quot;</span>
+<span class="n">edat</span> <span class="o">=</span> <span class="mi">19</span>
+</code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Atenció</p>
+<p>Si dins d’un mètode no usem <strong><code>self</code></strong>, estem creant una <em>variable local</em>, l’àmbit de la qual és només el propi mètode.</p>
+</div>
+<p>En el següent exemple, la variable <em><code>x</code></em> només existix dins del mètode <em><code>metode()</code></em> i desapareix quan este finalitza.</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Exemple</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">metode</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="mi">10</span>
+</code></pre></div>
+<h2 id="constructor-__init__">Constructor <code>__init__()</code></h2>
+<p>En l’exemple anterior hem utilitzat el mètode <em><code>assignar_dades()</code></em> per a crear i inicialitzar els atributs de l'objecte.</p>
+<p>Com que esta operació és necessària en la majoria de classes, Python incorpora un mètode especial anomenat <strong>constructor</strong>, definit amb el nom <strong><code>__init__()</code></strong>.</p>
+<div class="admonition note">
+<p class="admonition-title">Constructor <strong>init</strong>()</p>
+<p>El mètode <code>__init__()</code> s’executa automàticament cada vegada que es crea un objecte d'una classe i s'encarrega d’inicialitzar l’objecte quan es crea una nova instància.</p>
+</div>
+<p>Per exemple:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="n">edat</span>
+
+<span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>
+<span class="n">a2</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Maria&quot;</span><span class="p">,</span> <span class="mi">19</span><span class="p">)</span>
+</code></pre></div>
+<p>Quan executem:</p>
+<div class="highlight"><pre><span></span><code><span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>
+</code></pre></div>
+<p>Python crea primer un nou objecte de tipus <em><code>Alumne</code></em> i, immediatament després, executa:</p>
+<div class="highlight"><pre><span></span><code><span class="n">Alumne</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">a1</span><span class="p">,</span> <span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>       <span class="c1"># self=a1, nom=&#39;Carles&#39;, edat=18</span>
+</code></pre></div>
+<p>En el codi anterior:</p>
+<ul>
+<li>
+<p><em><code>nom</code></em> i <em><code>edat</code></em> són variables locals del mètode.</p>
+</li>
+<li>
+<p><em><code>self.nom</code></em> i <em><code>self.edat</code></em> són atributs de l’objecte.</p>
+</li>
+</ul>
+<p>El mètode <em><code>__init__()</code></em> té diverses característiques que cal recordar:</p>
+<ul>
+<li>
+<p>És un mètode especial que s’executa automàticament quan es crea una instància.</p>
+</li>
+<li>
+<p>És opcional. Una classe pot no definir-lo.</p>
+</li>
+<li>
+<p>El seu objectiu principal és inicialitzar l’estat de l’objecte.</p>
+</li>
+<li>
+<p>Sempre retorna implícitament <em><code>None</code></em>. No pot retornar altres tipus de dada.</p>
+</li>
+</ul>
+<h2 id="relacio-entre-parametres-i-atributs">Relació entre paràmetres i atributs</h2>
+<p>És habitual que els noms dels paràmetres coincidisquen amb els noms dels atributs:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="n">edat</span>
+</code></pre></div>
+<p>Esta convenció facilita la lectura del codi perquè deixa clara la relació entre les dades rebudes i els atributs creats.</p>
+<p>No obstant això, els noms dels paràmetres podrien ser diferents:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parametre_1</span><span class="p">,</span> <span class="n">parametre_2</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">parametre_1</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="n">parametre_2</span>
+</code></pre></div>
+<h2 id="constructors-amb-valors-per-defecte">Constructors amb valors per defecte</h2>
+<p>El mètode <em><code>__init__()</code></em> és un mètode normal i, per tant, pot utilitzar paràmetres amb valors per defecte:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">,</span> <span class="n">nota</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="n">edat</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nota</span> <span class="o">=</span> <span class="n">nota</span>
+
+<span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>          <span class="c1"># nota = 0</span>
+<span class="n">a2</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Maria&quot;</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="mf">8.5</span><span class="p">)</span>      <span class="c1"># nota = 8.5</span>
+</code></pre></div>
+<p>Ara bé, tot i que este codi funciona exactament igual, resulta menys expressiu i més difícil de llegir</p>
+<h2 id="validacio-datributs">Validació d'atributs</h2>
+<p>El constructor és també un lloc ideal per validar dades i assegurar-nos que els objectes es creen en un estat correcte i coherent.</p>
+<p>Per exemple, podem impedir que un alumne tinga un nom buit o una edat negativa:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">nom</span> <span class="o">==</span> <span class="s1">&#39;&#39;</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s1">&#39;El nom no pot estar buit.&#39;</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">edat</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;L&#39;edat no pot ser negativa.&quot;</span><span class="p">)</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="n">edat</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">notes</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">afegir_nota</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nota</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">nota</span> <span class="o">&lt;</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">nota</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;La nota ha d&#39;estar entre 0 i 10.&quot;</span><span class="p">)</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">notes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">nota</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">calcular_mitjana</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">notes</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="mi">0</span>
+
+        <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">notes</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">notes</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">mostrar_info</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">mitjana</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">calcular_mitjana</span><span class="p">()</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Alumne: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2">, Edat: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">edat</span><span class="si">}</span><span class="s2"> anys, Mitjana: </span><span class="si">{</span><span class="n">mitjana</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</code></pre></div>
+<h2 id="atributs-de-classe">Atributs de classe</h2>
+<div class="admonition note">
+<p class="admonition-title">Atributs de classe</p>
+<p>Els <em><code>atributs de classe</code></em> pertanyen a la classe mateixa i són compartits per totes les instàncies. Es definixen directament dins de la classe, però fora del constructor i de qualsevol mètode.</p>
+</div>
+<p>Per exemple:
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+<span class="n">centre</span> <span class="o">=</span> <span class="s2">&quot;IES Ramón Cid&quot;</span>
+</code></pre></div></p>
+<p>En este exemple, <em><code>centre</code></em> és un atribut de classe i existix una única còpia compartida per tots els objectes.</p>
+<p>Els atributs de classe solen utilitzar-se per a:
+* Dades comunes a totes les instàncies.
+* Constants relacionades amb la classe.
+* Comptadors o configuracions globals del tipus d’objecte.</p>
+<p><strong>EXEMPLE</strong><br>
+L'exemple següent combina atributs de classe i d’instància.</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="n">centre</span> <span class="o">=</span> <span class="s2">&quot;IES Example&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+
+
+<span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">)</span>
+<span class="n">a2</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Maria&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>En este codi:
+* <em><code>centre</code></em> és compartit per tots els alumnes.
+* <em><code>nom</code></em> és independent per a cada objecte.</p>
+<p><strong>Accés als atributs d'instància</strong>:
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">a1</span><span class="o">.</span><span class="n">nom</span><span class="p">)</span>           <span class="c1"># Carles</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a2</span><span class="o">.</span><span class="n">nom</span><span class="p">)</span>           <span class="c1"># Maria</span>
+</code></pre></div></p>
+<p><strong>Accés als atribut de classe a través dels objectes</strong>:
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">a1</span><span class="o">.</span><span class="n">centre</span><span class="p">)</span>        <span class="c1"># IES Ramón Cid</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a2</span><span class="o">.</span><span class="n">centre</span><span class="p">)</span>        <span class="c1"># IES Ramón Cid</span>
+</code></pre></div></p>
+<p>Encara que podem accedir a un atribut de classe des d’un objecte, conceptualment l’atribut continua pertanyent a la classe.</p>
+<p><strong>Accés als atributs de classe des de la classe</strong>:
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">Alumne</span><span class="o">.</span><span class="n">center</span><span class="p">)</span>        <span class="c1"># IES Ramón Cid</span>
+</code></pre></div></p>
+<p><strong>EXEMPLE</strong><br>
+Un ús habitual dels atributs de classe és mantindre informació compartida per totes les instàncies.</p>
+<div class="highlight"><span class="filename">Comptador d&#x27;instàncies</span><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Alumne</span><span class="p">:</span>
+    <span class="n">total_alumnes</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="n">Alumne</span><span class="o">.</span><span class="n">total_alumnes</span> <span class="o">+=</span> <span class="mi">1</span>
+
+
+<span class="n">a1</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">)</span>
+<span class="n">a2</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Maria&quot;</span><span class="p">)</span>
+<span class="n">a3</span> <span class="o">=</span> <span class="n">Alumne</span><span class="p">(</span><span class="s2">&quot;Aina&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">Alumne</span><span class="o">.</span><span class="n">total_alumnes</span><span class="p">)</span>     <span class="c1"># 3</span>
+</code></pre></div>
+<p>Cada vegada que es crea un objecte,</p>
+<div class="highlight"><pre><span></span><code><span class="n">Alumne</span><span class="o">.</span><span class="n">total_alumnes</span> <span class="o">+=</span> <span class="mi">1</span>
+</code></pre></div>
+<p>incrementa el valor compartit de la classe.</p>
+<p>Fixem-nos que estem modificant l'atribut amb:</p>
+<div class="highlight"><pre><span></span><code><span class="n">Alumne</span><span class="o">.</span><span class="n">total_alumnes</span>
+</code></pre></div>
+<p>i no amb:</p>
+<div class="highlight"><pre><span></span><code><span class="bp">self</span><span class="o">.</span><span class="n">total_alumnes</span>
+</code></pre></div>
+<p>Això és així perquè el comptador pertany a la classe i ha de ser compartit per totes les instàncies.</p>
+<h2 id="shadowing">Shadowing</h2>
+<p>En Python, podem llegir un <em>atribut de classe</em> tant des de la classe com des d’un objecte:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">Alumne</span><span class="o">.</span><span class="n">total_alumnes</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a1</span><span class="o">.</span><span class="n">total_alumnes</span><span class="p">)</span>
+</code></pre></div>
+<p>Quan Python busca un atribut en un objecte:</p>
+<ul>
+<li>
+<p>Primer busca si existix com a <em>atribut d’instància</em>.</p>
+</li>
+<li>
+<p>Si no el troba, busca en la classe.</p>
+</li>
+</ul>
+<p>Per esta raó <em><code>a1.total_alumnes</code></em> funciona, encara que l’atribut pertanga a la classe.</p>
+<p>Si intentem modificar-lo des d’un objecte,</p>
+<div class="highlight"><pre><span></span><code><span class="n">a1</span><span class="o">.</span><span class="n">total_alumnes</span> <span class="o">=</span> <span class="mi">99</span>
+</code></pre></div>
+<p>no estem modificant l’<em>atribut de classe</em>, sinó que estem creant un nou <em>atribut d’instància</em> dins d'<em>'a1'</em> </p>
+<p>Este nou atribut «tapa» o fa ombra (<em>shadowing</em>) a l’<em>atribut de classe</em>.</p>
+<div class="highlight"><pre><span></span><code><span class="n">a1</span><span class="o">.</span><span class="n">total_alumnes</span> <span class="o">=</span> <span class="mi">100</span>       <span class="c1"># Crea un atribut d&#39;instància</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a1</span><span class="o">.</span><span class="n">total_alumnes</span><span class="p">)</span>      <span class="c1"># 100 (atribut d&#39;instància)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a2</span><span class="o">.</span><span class="n">total_alumnes</span><span class="p">)</span>      <span class="c1"># 2   (atribut de classe)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">Alumne</span><span class="o">.</span><span class="n">total_alumnes</span><span class="p">)</span>  <span class="c1"># 2   (atribut de classe)</span>
+</code></pre></div>
+<h2 id="errors-comuns">Errors comuns</h2>
+<p><strong>Oblidar <code>self</code> en crear els atributs d’instància</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Base</span><span class="p">:</span>
+  <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span>                 <span class="c1"># Atribut de classe</span>
+  <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="mi">2</span>               <span class="c1"># Variable local a __init__() ja que no hem utilitzat self.n</span>
+
+<span class="n">b</span> <span class="o">=</span> <span class="n">Base</span><span class="p">()</span>
+<span class="n">Base</span><span class="o">.</span><span class="n">n</span>                  <span class="c1"># 0  Accés a l&#39;atribut de classe n</span>
+<span class="n">b</span><span class="o">.</span><span class="n">n</span>                     <span class="c1"># 0  No es pot accedir a n d&#39;__init__() ja que és una variable local, accedirem a l&#39;atribut de classe n</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Base</span><span class="p">:</span>
+  <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span>                 <span class="c1"># Atribut de classe</span>
+  <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">=</span> <span class="mi">2</span>          <span class="c1"># Atribut d&#39;instància</span>
+
+<span class="n">b</span> <span class="o">=</span> <span class="n">Base</span><span class="p">()</span>
+<span class="n">Base</span><span class="o">.</span><span class="n">n</span>                  <span class="c1"># 0  Accés a l&#39;atribut de classe n</span>
+<span class="n">b</span><span class="o">.</span><span class="n">n</span>                     <span class="c1"># 2  Accés a l&#39;atribut d&#39;instància n</span>
+</code></pre></div>
+<p><strong>Utilitzar una atribut d'instància abans de crear-lo</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Base</span><span class="p">:</span>
+  <span class="n">n</span> <span class="o">=</span> <span class="mi">9</span>                 <span class="c1"># Atribut de classe</span>
+  <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">n</span><span class="p">)</span>       <span class="c1"># Com no hi ha atribut d&#39;instància n mira si hi ha atribut de classe n.</span>
+
+<span class="n">b</span> <span class="o">=</span> <span class="n">Base</span><span class="p">()</span>              <span class="c1"># 9</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Base</span><span class="p">:</span>
+  <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">+</span> <span class="mi">1</span>     <span class="c1"># ERROR, intentem un self.n abans que existica.</span>
+                            <span class="c1"># AttributeError: &#39;Base&#39; object has no attribute &#39;n&#39;</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">Base</span><span class="p">()</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Base</span><span class="p">:</span>
+  <span class="n">n</span> <span class="o">=</span> <span class="mi">9</span>                     <span class="c1"># Atribut de classe</span>
+  <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">+</span> <span class="mi">1</span>     <span class="c1"># ERROR, intentem un self.n abans que existica.</span>
+
+<span class="n">b1</span> <span class="o">=</span> <span class="n">Base</span><span class="p">()</span>
+<span class="n">Base</span><span class="o">.</span><span class="n">n</span>                      <span class="c1"># 9</span>
+<span class="n">b1</span><span class="o">.</span><span class="n">n</span>                        <span class="c1"># 10</span>
+
+<span class="n">b2</span> <span class="o">=</span> <span class="n">Base</span><span class="p">()</span>
+<span class="n">Base</span><span class="o">.</span><span class="n">n</span>                      <span class="c1"># 9</span>
+<span class="n">b2</span><span class="o">.</span><span class="n">n</span>                        <span class="c1"># 10</span>
+</code></pre></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1406 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../06-composicio_objectes/">
+      
+      
+        <link rel="next" href="../08-herencia_multiple/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Herència simple - OPP</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/estils.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#herencia" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="OPP" class="md-header__button md-logo" aria-label="OPP" data-md-component="logo">
+      
+  <img src="../assets/Python.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            OPP
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Herència simple
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Canvia a mode oscur"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Canvia a mode oscur" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Canvia a mode clar"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Canvia a mode clar" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="OPP" class="md-nav__button md-logo" aria-label="OPP" data-md-component="logo">
+      
+  <img src="../assets/Python.png" alt="logo">
+
+    </a>
+    OPP
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programació orientada a objectes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-Instanciar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atributs de classe i d'instància
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-Encapsulacio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Encapsulació
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-getter_setter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Control d’accés als atributs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-metodes_especials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mètodes especials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-composicio_objectes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composició
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herència simple
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herència simple
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#necessitat-de-lherencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Necessitat de l'herència
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepte-dherencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concepte d'herència
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sintaxi-de-la-herencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sintaxi de la herència
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#heretar-atributs-i-metodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Heretar atributs i mètodes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#afegir-nou-comportament" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Afegir nou comportament
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sobreescriptura-de-metodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sobreescriptura de mètodes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#super" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        super()
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#polimorfisme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polimorfisme
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Polimorfisme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sobreescriptura-de-metodes-override" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sobreescriptura de mètodes (override)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#duck-typing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Duck typing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classes-abstractes-i-interficies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes abstractes i interfícies
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Classes abstractes i interfícies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#concepte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concepte
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#abc-i-abstractmethod" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ABC i @abstractmethod
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interficies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interfícies
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-herencia_multiple/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herència múltiple
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-metodes_estatics_classe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mètodes estàtics i de classe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-dataclasses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dataclasses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-solid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principis SOLID
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#necessitat-de-lherencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Necessitat de l'herència
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepte-dherencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concepte d'herència
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sintaxi-de-la-herencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sintaxi de la herència
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#heretar-atributs-i-metodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Heretar atributs i mètodes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#afegir-nou-comportament" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Afegir nou comportament
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sobreescriptura-de-metodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sobreescriptura de mètodes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#super" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        super()
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#polimorfisme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polimorfisme
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Polimorfisme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sobreescriptura-de-metodes-override" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sobreescriptura de mètodes (override)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#duck-typing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Duck typing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classes-abstractes-i-interficies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes abstractes i interfícies
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Classes abstractes i interfícies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#concepte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concepte
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#abc-i-abstractmethod" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ABC i @abstractmethod
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interficies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interfícies
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="herencia">Herència</h1>
+<h2 id="necessitat-de-lherencia">Necessitat de l'herència</h2>
+<p>Imaginem que estem dissenyant un programa i creem les següents classes:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Gos</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">dormir</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2"> està dormint.&quot;</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">menjar</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2"> està menjant.&quot;</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Gat</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">dormir</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2"> està dormint.&quot;</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">menjar</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2"> està menjant.&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>Com es pot observar, les classes <code>Gos</code> i <code>Gat</code> compartixen el mateix atribut i els mateixos mètodes. Esta duplicació de codi fa que el codi siga més difícil de mantindre i augmenta la probabilitat de comente errors. Per exemple, si necessitarem modificar el comportament de <code>dormir()</code>, hauríem de canviar-lo en les dos classes. La OPP resol este problema amb la <strong>herència</strong>.</p>
+<h2 id="concepte-dherencia">Concepte d'herència</h2>
+<p>La <strong>herència</strong> és un mecanisme de la POO que permet crear una classe nova (anomenada <strong>classe filla</strong> o <strong>subclasse</strong>) a partir d'una de ja existent (anomenada <strong>classe mare</strong> o <strong>superclasse</strong>). La <em>classe filla</em> hereta automàticament tots els atributs i mètodes de la <em>classe mare</em>, el que evita duplicar codi. A més, permet afegir nous atributs i mètodes, o bé  modificar el comportament dels existents per a adaptar-los a les seues necessitats.</p>
+<p>La herència es basa en una relació del tipus «<strong>és un</strong>». És a dir, la <em>classe filla</em> és un tipus especial o concret de la <em>classe mare</em>.</p>
+<p>Per exemple:</p>
+<ul>
+<li>
+<p>Un <code>Gos</code> és un <code>Animal</code>.</p>
+</li>
+<li>
+<p>Un <code>Professor</code> és una <code>Persona</code>.</p>
+</li>
+<li>
+<p>Un <code>CotxeElectric</code> és un <code>Cotxe</code>.</p>
+</li>
+</ul>
+<p>La herència és adequada quan es dona alguna de les següents condicions:</p>
+<ul>
+<li>
+<p><strong>Compartició d'estructura o comportament</strong><br>
+  Diferents classes necessiten utilitzar els mateixos atributs o mètodes.</p>
+</li>
+<li>
+<p><strong>Reutilització de codi</strong><br>
+  Volem evitar la duplicació de codi escrivint la lògica comuna en un sol lloc.</p>
+</li>
+<li>
+<p><strong>Relació d'identitat ("és un")</strong><br>
+  Té sentit lògic que la <em>subclasse</em> siga tractada com si fóra la <em>classe base</em>. Per exemple: un Gos és un Animal, o un Cotxe és un Vehicle.</p>
+</li>
+</ul>
+<h2 id="sintaxi-de-la-herencia">Sintaxi de la herència</h2>
+<p>La sintaxi bàsica de l’herència és:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Subclasse</span><span class="p">(</span><span class="n">ClasseBase</span><span class="p">)</span>
+    <span class="k">pass</span>
+</code></pre></div>
+<p>Per exemple:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Animal</span><span class="p">:</span>
+    <span class="k">pass</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Gos</span><span class="p">(</span><span class="n">Animal</span><span class="p">):</span>
+    <span class="k">pass</span>
+</code></pre></div>
+<p>Esta relació indica un jerarquia, de manera que:</p>
+<ul>
+<li>
+<p><em><code>Animal</code></em> és la <strong>classe base</strong> o <strong>classe mare</strong> de <em><code>Gos</code></em>.</p>
+</li>
+<li>
+<p><em><code>Gos</code></em> és la <strong>classe derivada</strong>, <strong>classe filla</strong> o <strong>subclasse</strong> d'<code>Animal</code>.</p>
+</li>
+</ul>
+<h2 id="heretar-atributs-i-metodes">Heretar atributs i mètodes</h2>
+<p>Suposem que tenim la <em>classe base</em>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Animal</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">dormir</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2"> està dormint.&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>Ara creem la <em>subclasse</em>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Gos</span><span class="p">(</span><span class="n">Animal</span><span class="p">):</span>
+    <span class="k">pass</span>
+</code></pre></div>
+<p>Tot i que <em><code>Gos</code></em> està buit, hereta automàticament:</p>
+<ul>
+<li>
+<p>L’atribut <code>nom</code>.</p>
+</li>
+<li>
+<p>El constructor <code>__init__()</code>.</p>
+</li>
+<li>
+<p>El mètode <code>dormir()</code>.</p>
+</li>
+</ul>
+<p>Per tant, podem executar codi com:</p>
+<div class="highlight"><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">Gos</span><span class="p">(</span><span class="s2">&quot;Kuki&quot;</span><span class="p">)</span>
+<span class="n">g</span><span class="o">.</span><span class="n">dormir</span><span class="p">()</span>          <span class="c1"># Kuki està dormint.</span>
+</code></pre></div>
+<p>Quan Python no troba un atribut o mètode en la <em>subclasse</em>, el busca automàticament en la <em>classe base</em>.</p>
+<h2 id="afegir-nou-comportament">Afegir nou comportament</h2>
+<p>Una <em>subclasse</em> també pot afegir funcionalitats pròpies.</p>
+<p>Seguint amb l'exemple anterior:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Gos</span><span class="p">(</span><span class="n">Animal</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">lladrar</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nom</span><span class="si">}</span><span class="s2"> diu: guau guau!&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>D'esta manera, un <code>Gos</code> ja pot lladrar:</p>
+<div class="highlight"><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">Gos</span><span class="p">(</span><span class="s2">&quot;Kuki&quot;</span><span class="p">)</span>
+<span class="n">g</span><span class="o">.</span><span class="n">dormir</span><span class="p">()</span>      <span class="c1"># Kuki està dormint.</span>
+<span class="n">g</span><span class="o">.</span><span class="n">lladrar</span><span class="p">()</span>     <span class="c1"># Kuki diu: guau guau!</span>
+</code></pre></div>
+<h2 id="sobreescriptura-de-metodes">Sobreescriptura de mètodes</h2>
+<p>La <strong>sobreescriptura</strong> de mètodes (o <em>override</em>) és la capacitat que té una <em>subclasse</em> de redefinir un mètode de la <em>classe base</em>. D'esta manera, la <em>subclasse</em> manté el mateix nom del mètode però pot canviar o adaptar el seu comportament específic.</p>
+<p>En el següent exemple, la classe <em><code>Gos</code></em> sobreescriu el mètode <em><code>fer_so()</code></em> heretat de la <em>classe base</em>.</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Animal</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fer_so</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;So genèric d&#39;animal&quot;</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Gos</span><span class="p">(</span><span class="n">Animal</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fer_so</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;guau, guau&quot;</span><span class="p">)</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="n">Animal</span><span class="p">()</span>
+<span class="n">g</span> <span class="o">=</span> <span class="n">Gos</span><span class="p">()</span>
+
+<span class="n">a</span><span class="o">.</span><span class="n">fer_so</span><span class="p">()</span>      <span class="c1"># So genèric d&#39;animal</span>
+<span class="n">g</span><span class="o">.</span><span class="n">fer_so</span><span class="p">()</span>      <span class="c1"># guau, guau</span>
+</code></pre></div>
+<p>El mètode de <em><code>Gos</code></em> sobreescriu el d'<code>Animal</code>. D'esta manera, quan s'executa:</p>
+<div class="highlight"><pre><span></span><code><span class="n">g</span><span class="o">.</span><span class="n">fer_so</span><span class="p">()</span>
+</code></pre></div>
+<p>s'utilitza la versió definida en <em><code>Gos</code></em>, no la d'<em><code>Animal</code></em>.</p>
+<h2 id="super">super()</h2>
+<p>Quan redefinim un mètode en una <em>subclasse</em>, de vegades volem reutilitzar part del comportament de la <em>classe base</em>. La funció <strong>super()</strong> permet accedir als <strong>mètodes</strong> de la <strong>classe base</strong> des d'una <em>subclasse</em>.</p>
+<p>Un cas molt habitual és reutilitzar el constructor de la <em>classe base</em>.</p>
+<p>Per exemple:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Persona</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">edat</span> <span class="o">=</span> <span class="n">edat</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Professor</span><span class="p">(</span><span class="n">Persona</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">,</span> <span class="n">especialitat</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">especialitat</span> <span class="o">=</span> <span class="n">especialitat</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">Professor</span><span class="p">(</span><span class="s2">&quot;Marta&quot;</span><span class="p">,</span> <span class="mi">35</span><span class="p">,</span> <span class="s2">&quot;Informàtica&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">nom</span><span class="p">)</span>            <span class="c1"># Marta</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">edat</span><span class="p">)</span>           <span class="c1"># 35                    </span>
+<span class="nb">print</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">especialitat</span><span class="p">)</span>   <span class="c1"># Informàtica</span>
+</code></pre></div>
+<p>Amb el següent codi:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">nom</span><span class="p">,</span> <span class="n">edat</span><span class="p">)</span>
+</code></pre></div>
+<p>estem cridant el constructor de la <em>clase base</em>. D'esta manera <code>Persona</code> inicialitzarà <code>nom</code> i <code>edat</code> i <code>Professor</code> inicialitza <code>especialitat</code>.</p>
+<p>Per raons didàctiques, vegem que passa si el constructor de la classe <code>Persona</code> no crida el constructor de la classe <code>Persona</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Professor</span><span class="p">(</span><span class="n">Persona</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">especialitat</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">especialitat</span> <span class="o">=</span> <span class="n">especialitat</span>
+</code></pre></div>
+<p>En estes cas, saltarà un error semblant a:
+<div class="highlight"><pre><span></span><code><span class="ne">AttributeError</span><span class="p">:</span> <span class="s1">&#39;Professor&#39;</span> <span class="nb">object</span> <span class="n">has</span> <span class="n">no</span> <span class="n">attribute</span> <span class="s1">&#39;nom&#39;</span>
+</code></pre></div></p>
+<p>Quan en una <em>classe base</em> definim el mètode <code>__init__()</code> estem sobreescribint l'<code>__init__()</code> de la <em>classe base</em>.</p>
+<p>En l'exemple, com no fem explícitament un <code>super().__init__(nom)</code>, el constructor de <code>Persona</code> mai s'arriba a executar i l'atribut <code>especialitat</code> no es crea.</p>
+<hr />
+<p><strong>EXEMPLE</strong><br></p>
+<p>L’objectiu és que totes les <em>subclasses</em> compartisquen la mateixa «<em>interfície</em>» <em><code>calcular_sou()</code></em>, però cadascuna la implemente segons les seues regles.</p>
+<div class="highlight"><span class="filename">Classe base</span><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Empleat</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">sou_base</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sou_base</span> <span class="o">=</span> <span class="n">sou_base</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">calcular_sou</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">sou_base</span>
+</code></pre></div>
+<div class="highlight"><span class="filename">Subclasse 1</span><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">EmpleatFix</span><span class="p">(</span><span class="n">Empleat</span><span class="p">):</span>
+    <span class="k">pass</span>
+</code></pre></div>
+<div class="highlight"><span class="filename">Subclasse 2</span><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">EmpleatPerHores</span><span class="p">(</span><span class="n">Empleat</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">,</span> <span class="n">sou_hora</span><span class="p">,</span> <span class="n">hores</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">nom</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sou_hora</span> <span class="o">=</span> <span class="n">sou_hora</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">hores</span> <span class="o">=</span> <span class="n">hores</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">calcular_sou</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">sou_hora</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">hores</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="n">e1</span> <span class="o">=</span> <span class="n">EmpleatFix</span><span class="p">(</span><span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="mi">1500</span><span class="p">)</span>
+<span class="n">e2</span> <span class="o">=</span> <span class="n">EmpleatPerHores</span><span class="p">(</span><span class="s2">&quot;Aina&quot;</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">80</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">e1</span><span class="o">.</span><span class="n">nom</span><span class="p">,</span> <span class="n">e1</span><span class="o">.</span><span class="n">calcular_sou</span><span class="p">())</span>            <span class="c1"># Carles 1500</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">e2</span><span class="o">.</span><span class="n">nom</span><span class="p">,</span> <span class="n">e2</span><span class="o">.</span><span class="n">calcular_sou</span><span class="p">())</span>            <span class="c1"># Aina 960</span>
+</code></pre></div>
+<h2 id="polimorfisme">Polimorfisme</h2>
+<p>En OOP, parlem de <strong>polimorfisme</strong> quan tenim diferents classes, normalment relacionades per herència, que compartixen el mateix mètode (mateix nom), però cada classe l'implementa de manera diferent. El <strong>polimorfisme</strong> apareix habitualment quan diverses subclasses redefinixen el mateix mètode.</p>
+<h3 id="sobreescriptura-de-metodes-override">Sobreescriptura de mètodes (override)</h3>
+<p>La forma més habitual de <strong>polimorfisme</strong> és a mitjançant de la <strong>sobreescriptura de mètodes</strong>.</p>
+<p>En el següent exemple, cridem el mateix mètode <em><code>fer_so()</code></em>, però el resultat depén de la classe real de l’objecte.</p>
+<div class="highlight"><span class="filename">Classe base</span><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Animal</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fer_so</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;So genèric d&#39;animal&quot;</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><span class="filename">Subclasses</span><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Gos</span><span class="p">(</span><span class="n">Animal</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fer_so</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Gua Guau!&quot;</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Gat</span><span class="p">(</span><span class="n">Animal</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fer_so</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Meu meu!&quot;</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="n">animals</span> <span class="o">=</span> <span class="p">[</span><span class="n">Gos</span><span class="p">(),</span> <span class="n">Gat</span><span class="p">(),</span> <span class="n">Gos</span><span class="p">()]</span>
+
+<span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">animals</span><span class="p">:</span>
+    <span class="n">a</span><span class="o">.</span><span class="n">fer_so</span><span class="p">()</span>
+
+<span class="n">Bup</span> <span class="n">bup</span><span class="err">!</span>
+<span class="n">Meu</span> <span class="n">meu</span><span class="err">!</span>
+<span class="n">Bup</span> <span class="n">bup</span><span class="err">!</span>
+</code></pre></div>
+<p>El <strong>polimorfisme</strong> és especialment útil quan treballem amb col·leccions (llistes, tuples, etc.) d'objectes relacionats per herència.</p>
+<p>Per exemple, una llista pot contindre diferents <em>subclasses</em> d’una mateixa <em>classe base</em>. Seguint amb l'exemple:</p>
+<div class="highlight"><pre><span></span><code><span class="n">llista</span> <span class="o">=</span> <span class="p">[</span><span class="n">Gos</span><span class="p">(),</span> <span class="n">Gat</span><span class="p">(),</span> <span class="n">Animal</span><span class="p">()]</span>
+</code></pre></div>
+<p>El programa pot executar el mateix mètode per a tots, sense cap sentència condicional:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">obj</span> <span class="ow">in</span> <span class="n">llista</span><span class="p">:</span>
+    <span class="n">obj</span><span class="o">.</span><span class="n">fer_so</span><span class="p">()</span>
+</code></pre></div>
+<p>Això evita codi com:</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="n">Gos</span><span class="p">):</span>
+    <span class="o">...</span>
+<span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="n">Gat</span><span class="p">):</span>
+    <span class="o">...</span>
+</code></pre></div>
+<h3 id="duck-typing">Duck typing</h3>
+<p>En Python, el <strong>polimorfisme</strong> no depén necessàriament de la herència. Python seguix sovint una filosofia «Duck Typing» que diu: «Si camina com un ànec i sona com un ànec, és un ànec».</p>
+<p>El que importa no és el tipus exacte de l’objecte, sinó si disposa dels mètodes necessaris.</p>
+<p>Exemple:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Impressora</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">imprimir</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Imprimint document...&quot;</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Pantalla</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">imprimir</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Mostrant en pantalla...&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>Encara que <em>Impressora</em> i <em>Pantalla</em> no compartisquen cap herència, les dos tenen el mètode <em>imprimir()</em>. Per tant, podem fer:</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">executar_impressio</span><span class="p">(</span><span class="n">dispositiu</span><span class="p">):</span>
+    <span class="n">dispositiu</span><span class="o">.</span><span class="n">imprimir</span><span class="p">()</span>
+
+<span class="n">executar_impressio</span><span class="p">(</span><span class="n">Impressora</span><span class="p">())</span>    <span class="c1"># Imprimint document...</span>
+<span class="n">executar_impressio</span><span class="p">(</span><span class="n">Pantalla</span><span class="p">())</span>      <span class="c1"># Mostrant en pantalla...</span>
+</code></pre></div>
+<h2 id="classes-abstractes-i-interficies">Classes abstractes i interfícies</h2>
+<h3 id="concepte">Concepte</h3>
+<p>Suposem que estem dissenyant un sistema de pagaments per a una botiga online. Podríem crear una <em>classe base</em> <em><code>Pagament</code></em> i fer servir un error de tipus <em><code>NotImplementedError</code></em> per avisar els desenvolupadors de que cal redefinir el mètode:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Pagament</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">pagar</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">quantitat</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">NotImplementedError</span><span class="p">(</span><span class="s2">&quot;Este mètode s&#39;ha d&#39;implementar en una subclasse.&quot;</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PagamentTargeta</span><span class="p">(</span><span class="n">Pagament</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">pagar</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">quantitat</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Pagant </span><span class="si">{</span><span class="n">quantitat</span><span class="si">}</span><span class="s2">€ amb targeta...&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>Este enfocament té dos problemes de disseny:</p>
+<ul>
+<li>
+<p>Podem instanciar la <em>classe base</em> encara que això no tinga sentit ja que un pagament genèric no es pot processar.</p>
+</li>
+<li>
+<p>Si un programador crea una <em>subclasse</em> <em><code>PagamentBizum</code></em> i s'oblida de programar el mètode <em><code>pagar()</code></em>, Python no protestarà fins i el programa fallarà en temps d'execució.</p>
+</li>
+</ul>
+<p>Per a evitar estos problemes s'utilitzem les <strong>classes abstractes</strong>.</p>
+<p>Una <strong>classe abstracta</strong> és una classe que servix com a base per a altres classes, definix una estructura comuna i declara mètodes sense codi que han de ser implementats per les subclasses.</p>
+<p>Normalment, no té sentit instanciar una <strong>classe abstracta</strong> ja que no te definit tot el codi. El seu objectiu és definir un «contracte», de manera que totes les subclasses han de proporcionar una implementació dels mètodes abstractes.</p>
+<p><strong>EXEMPLE</strong><br>
+Suposem la classe <em><code>Figura</code></em> que declara el mètode <em><code>area()</code></em> com abstracte (sense implementar).</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Figura</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">area</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">pass</span>
+</code></pre></div>
+<p>Instanciar la classe anterior, encara que possible, no té cap sentit ja que el mètode <em><code>area()</code></em> no està implementat (<code>pass</code>).</p>
+<div class="highlight"><pre><span></span><code><span class="n">f</span> <span class="o">=</span> <span class="n">Figura</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">area</span><span class="p">())</span>     <span class="c1"># Error</span>
+</code></pre></div>
+<p>Un altre problema del codi anterior és que algú podria crear una subclasse i oblidar-se d’implementar <em><code>area()</code></em> i el programa fallaria en temps d’execució.</p>
+<p><div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Rectangle</span><span class="p">(</span><span class="n">Figura</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ample</span><span class="p">,</span> <span class="n">alt</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">ample</span> <span class="o">=</span> <span class="n">ample</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">alt</span> <span class="o">=</span> <span class="n">alt</span>
+</code></pre></div>
+Ací <em><code>Rectangle</code></em> hereta <em><code>area()</code></em> però continua sense implementara. El programa no fallarà fins que intentem usar <code>area()</code>.</p>
+<h3 id="abc-i-abstractmethod">ABC i @abstractmethod</h3>
+<p>Per a definir classe abstractes Python proporciona el mòdul de la biblioteca estàndard <strong>ABC</strong> (<em>Abstract Base Classes</em>).</p>
+<p>Per a transformar una classe normal en abstracta hem de:</p>
+<ul>
+<li>
+<p>Heretar de la classe '<strong>ABC</strong>.</p>
+</li>
+<li>
+<p>Marcar els mètodes abstractes amb el decorador <strong>@abstractmethod</strong>.</p>
+</li>
+</ul>
+<p>Una classe abstracta pot combinar mètodes abstractes i mètodes ja implementats.</p>
+<p><strong>EXEMPLE</strong><br>
+En el següent codi la classe <em><code>Figura</code></em> deriva d’<strong><code>ABC</code></strong>, el que indica que és un <em>classe abstracta</em>. El decorador <em><code>@abstractmethod</code></em> indica que <em><code>area()</code></em> és un mètode obligatori.</p>
+<p>Ara, qualsevol subclasse de <em><code>Figura</code></em> esta obligada a implementar el mètode <em>'area()'</em>. Si intentarem instanciar <em><code>Figura</code></em> es llançarà un error del tipus:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">ABC</span><span class="p">,</span> <span class="n">abstractmethod</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Figura</span><span class="p">(</span><span class="n">ABC</span><span class="p">):</span>      <span class="c1"># Classe abstracta</span>
+
+    <span class="nd">@abstractmethod</span> 
+    <span class="k">def</span><span class="w"> </span><span class="nf">area</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>     <span class="c1"># Mètode abstracte (sense codi)</span>
+        <span class="k">pass</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">descriure</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>  <span class="c1"># Mètode normal amb implementació</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Sóc una figura geomètrica i la meua àrea és </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">area</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Rectangle</span><span class="p">(</span><span class="n">Figura</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ample</span><span class="p">,</span> <span class="n">alt</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">ample</span> <span class="o">=</span> <span class="n">ample</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">alt</span> <span class="o">=</span> <span class="n">alt</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">area</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">ample</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">alt</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Cercle</span><span class="p">(</span><span class="n">Figura</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">radi</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">radi</span> <span class="o">=</span> <span class="n">radi</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">area</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="mf">3.1416</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">radi</span> <span class="o">**</span> <span class="mi">2</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="n">figures</span> <span class="o">=</span> <span class="p">[</span><span class="n">Rectangle</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">Cercle</span><span class="p">(</span><span class="mi">2</span><span class="p">)]</span>
+
+<span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">figures</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">area</span><span class="p">())</span>
+<span class="mi">15</span>
+<span class="mf">12.5664</span>
+</code></pre></div>
+<p>Si una subclasse no implementa area(), Python llançarà un error en el moment d'instanciar-la.</p>
+<p>Per exemple:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Triangle</span><span class="p">(</span><span class="n">Figura</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="n">altura</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">base</span> <span class="o">=</span> <span class="n">base</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">altura</span> <span class="o">=</span> <span class="n">altura</span>
+
+<span class="n">t</span> <span class="o">=</span> <span class="n">Triangle</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="ne">TypeError</span><span class="p">:</span> <span class="n">Can</span><span class="s1">&#39;t instantiate abstract class Triangle with abstract method area</span>
+</code></pre></div>
+<h3 id="interficies">Interfícies</h3>
+<p>En llenguatges de tipat fix com Java o C#, una interfície és una estructura que definix mètodes obligatoris, però sense implementació. En Python no existix la paraula reservada <em>interface</em>, però podem fer el mateix amb una <em>classe abstracta</em> que només tinga mètodes abstractes</p>
+<p>Exemple:
+<div class="highlight"><span class="filename">Classe interfície</span><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">ABC</span><span class="p">,</span> <span class="n">abstractmethod</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Exportable</span><span class="p">(</span><span class="n">ABC</span><span class="p">):</span>
+    <span class="nd">@abstractmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">exportar</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">pass</span>
+</code></pre></div></p>
+<p>Això actua com una interfície: qualsevol classe <code>Exportable</code> ha d’implementar <code>exportar()</code>.</p>
+<p><strong>EXEMPLE</strong><br>
+Suposem que volem exportar dades de diferents format com <em>json</em>, <em>csv</em> o <em>txt</em>.</p>
+<div class="highlight"><span class="filename">Classe interfície</span><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">ABC</span><span class="p">,</span> <span class="n">abstractmethod</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Exportador</span><span class="p">(</span><span class="n">ABC</span><span class="p">):</span>
+    <span class="nd">@abstractmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">exportar</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dades</span><span class="p">):</span>
+        <span class="k">pass</span>
+</code></pre></div>
+<div class="highlight"><span class="filename">Subclasses</span><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">ExportadorJSON</span><span class="p">(</span><span class="n">Exportador</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">exportar</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dades</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">dades</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">ExportadorTXT</span><span class="p">(</span><span class="n">Exportador</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">exportar</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dades</span><span class="p">):</span>
+        <span class="n">linies</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">clau</span><span class="o">.</span><span class="n">capitalize</span><span class="p">()</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">valor</span><span class="si">}</span><span class="s2">&quot;</span> <span class="k">for</span> <span class="n">clau</span><span class="p">,</span> <span class="n">valor</span> <span class="ow">in</span> <span class="n">dades</span><span class="o">.</span><span class="n">items</span><span class="p">()]</span>
+        <span class="k">return</span> <span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">linies</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="n">exportadors</span> <span class="o">=</span> <span class="p">[</span><span class="n">ExportadorJSON</span><span class="p">(),</span> <span class="n">ExportadorTXT</span><span class="p">()]</span>
+<span class="n">dades</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;nom&quot;</span><span class="p">:</span> <span class="s2">&quot;Carles&quot;</span><span class="p">,</span> <span class="s2">&quot;edat&quot;</span><span class="p">:</span> <span class="mi">18</span><span class="p">}</span>
+
+<span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">exportadors</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">exportar</span><span class="p">(</span><span class="n">dades</span><span class="p">))</span>
+
+<span class="c1"># {&quot;nom&quot;: &quot;Carles&quot;, &quot;edat&quot;: 18}</span>
+<span class="c1"># Nom: Carles</span>
+<span class="c1"># Edat: 18</span>
+</code></pre></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

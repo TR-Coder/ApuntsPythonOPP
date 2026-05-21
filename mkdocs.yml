@@ -1,0 +1,53 @@
+site_name: OPP
+docs_dir: 'md'
+site_dir: 'docs'
+theme:
+  name: material                 # pip install mkdocs-material
+  logo: assets/Python.png
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+  icon:
+    repo: 'fontawesome/brands/github'
+  favicon: assets/favicon.ico
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7 
+        name: Canvia a mode oscur
+
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Canvia a mode clar
+nav:
+  - Programació orientada a objectes: index.md
+  - Atributs de classe i d'instància: 02-Instanciar.md
+  - Encapsulació: 03-Encapsulacio.md
+  - Control d’accés als atributs: 04-getter_setter.md
+  - Mètodes especials: 05-metodes_especials.md
+  - Composició: 06-composicio_objectes.md
+  - Herència simple: 07-herencia.md
+  - Herència múltiple: 08-herencia_multiple.md
+  - Mètodes estàtics i de classe: 09-metodes_estatics_classe.md
+  - Dataclasses: 10-dataclasses.md
+  - Principis SOLID: 11-solid.md
+markdown_extensions:
+  - pymdownx.superfences        # pip install pymdown-extensions
+  - admonition
+  - pymdownx.highlight:
+      linenums: false
+  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+extra_css:
+  - css/estils.css
+plugins: 
+  - search
+
+
+
