@@ -1,8 +1,9 @@
-site_name: OPP
+site_name: Curs de Python
 docs_dir: 'md'
 site_dir: 'docs'
 theme:
   name: material                 # pip install mkdocs-material
+  language: ca
   logo: assets/Python.png
   features:
     - navigation.sections
@@ -16,7 +17,6 @@ theme:
       toggle:
         icon: material/brightness-7 
         name: Canvia a mode oscur
-
     - scheme: slate
       toggle:
         icon: material/brightness-4
@@ -34,6 +34,7 @@ nav:
   - Dataclasses: 10-dataclasses.md
   - Principis SOLID: 11-solid.md
 markdown_extensions:
+  - attr_list
   - pymdownx.superfences        # pip install pymdown-extensions
   - admonition
   - pymdownx.highlight:
@@ -48,6 +49,60 @@ extra_css:
   - css/estils.css
 plugins: 
   - search
-
+  - page-to-pdf
+  - with-pdf:                         # este plugin no va molt bé. Tampoc respecta tipus de lletra.
+      author: "Toni Ripollés"
+      copyright: "IES Ramón Cid"
+      cover: true
+      cover_title: "Apunts de Python"
+      # back_cover: false
+      cover_subtitle: "Programació orientada a objectes"
+      #custom_template_path: TEMPLATES PATH
+      #
+      #toc_title: TOC TITLE TEXT
+      #heading_shift: false
+      #toc_level: 3
+      #ordered_chapter_level: 2
+      #excludes_children:
+      #    - 'release-notes/:upgrading'
+      #    - 'release-notes/:changelog'
+      #
+      #exclude_pages:
+      #    - 'bugs/'
+      #    - 'appendix/contribute/'
+      #convert_iframe:
+      #    - src: IFRAME SRC
+      #      img: POSTER IMAGE URL
+      #      text: ALTERNATE TEXT
+      #    - src: ...
+      #two_columns_level: 3
+      #
+      #render_js: true
+      #headless_chrome_path: headless-chromium
+      #
+      output_path: pdf/apunts.pdf
+      #enabled_if_env: ENABLE_PDF_EXPORT
+      #
+      #debug_html: true
+      #show_anchors: true
+      #verbose: true
+  - print-site:
+      add_to_navigation: true
+      print_page_title: 'Lloc web complet per imprimir'
+      print_page_basename: 'print_page'
+      add_print_site_banner: false
+      # Table of contents
+      add_table_of_contents: true
+      toc_title: 'Taula de continguts'
+      toc_depth: 6
+      # Content-related
+      add_full_urls: false
+      enumerate_headings: true
+      enumerate_figures: false
+      add_cover_page: true
+      cover_page_template: ""
+      path_to_pdf: ""
+      include_css: true
+      enabled: true
 
 

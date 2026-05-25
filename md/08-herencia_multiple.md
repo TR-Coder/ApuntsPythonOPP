@@ -28,7 +28,7 @@ a.volar()       # Estic volant
 a.nadar()       # Estic nadant
 ```
 
-# Problema de l’herència múltiple
+## Problema de l’herència múltiple
 L’*herència múltiple* és potent, però també introduïx complexitat. El principal problema apareix quan diverses *classes base* definixen atributs o mètodes amb el mateix nom.
 
 Per exemple:
@@ -187,7 +187,9 @@ class D(B, C): ...
 
 Analitzem diferents problemes que es poden donar:
 
-#### Conflicte per heretar el mateix mètode
+***
+
+**Conflicte per heretar el mateix mètode**<br>
 ```python
 class A:
     def saludar(self):
@@ -216,8 +218,9 @@ Quin s’executa? Segon l’RMO es D
 graph LR;
 D[D] --> B[B] --> C[C] --> A[A] --> O[object]
 ```
+***
 
-#### B i C redefineixen el mateix mètode
+***B i C redefineixen el mateix mètode***<br>
 
 ```python
 class A:
@@ -238,7 +241,9 @@ class D(B, C):
 
 Segon l’*RMO* s’executarà el B. Python busca primer en D, després en B (i el troba allí). Per tant, C ni s’arriba a mirar
 
-#### Crides duplicades al pare
+***
+
+***Crides duplicades al pare***<br>
 
 El problema més greu és quan les classes criden al pare i podrien acabar executant-lo dos vegades. El problema del diamant en essència que múltiples camins d’herència fan que el mateix «pare comú» puga executar-se més d’una vegada.
 
