@@ -19,7 +19,7 @@
     font-weight: 700;
 }
 
-/* 
+ 
 #print-site-cover-page .md-typeset__scrollwrap {
     display: none !important;
 }
@@ -36,10 +36,10 @@
 #print-page-toc ul {
     list-style-type: none !important;
     padding-left: 0 !important;
-} */
+} 
 
 
-/* 
+
 @media print {
     #print-page-toc h1 {
         text-align: center !important;
@@ -89,4 +89,4 @@
         color: #666 !important;
     }
 
-} */
+} 
